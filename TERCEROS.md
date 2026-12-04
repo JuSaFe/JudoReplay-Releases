@@ -19,8 +19,8 @@ dinámica, todo sustituible (ver §2).
 
 | Paquete | Versión | Licencia | Notas |
 |---|---|---|---|
-| Avalonia, Avalonia.Desktop, Avalonia.Themes.Fluent, Avalonia.Diagnostics | 11.3.6 | MIT | `Avalonia.Diagnostics` se excluye en Release |
-| Avalonia.Fonts.Inter | 11.3.6 | MIT (paquete) · **SIL OFL 1.1** (tipografía Inter) | Redistribución libre; hay que conservar el aviso de copyright de la fuente |
+| Avalonia, Avalonia.Desktop, Avalonia.Themes.Fluent | 12.2.1 | MIT | |
+| Avalonia.Fonts.Inter | 12.2.1 | MIT (paquete) · **SIL OFL 1.1** (tipografía Inter) | Redistribución libre; hay que conservar el aviso de copyright de la fuente |
 | CommunityToolkit.Mvvm | 8.4.0 | MIT | |
 | FFmpeg.AutoGen | 8.1.0 | MIT | El reproductor: las declaraciones para llamar a las bibliotecas de FFmpeg, que carga en tiempo de ejecución |
 | Microsoft.Extensions.DependencyInjection | 10.0.3 | MIT | |
@@ -35,7 +35,7 @@ Sin dependencias externas: solo la biblioteca base de .NET (`HttpClient`, `Clien
 
 | Componente | Licencia | Cómo se usa |
 |---|---|---|
-| .NET 9 | MIT | Runtime incluido en los paquetes autocontenidos |
+| .NET 10 | MIT | Runtime incluido en los paquetes autocontenidos |
 | **FFmpeg** 8.1.3 | **LGPL 2.1 o posterior** | Graba con el **ejecutable** `ffmpeg`, que JudoReplay lanza como proceso hijo, y reproduce con las **bibliotecas compartidas** (avcodec, avformat, avutil, swscale, swresample), cargadas en tiempo de ejecución. Todo va en la carpeta `ffmpeg/` junto al ejecutable |
 | dav1d 1.5.4 | BSD 2 cláusulas | Dentro de las bibliotecas de FFmpeg: decodifica AV1 en los equipos sin AV1 por hardware |
 | libvpl 2.16.0 | MIT | Dentro de las bibliotecas de FFmpeg (Windows y Linux): Intel QuickSync |
